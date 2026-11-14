@@ -1,7 +1,7 @@
 {
   "name": "DSR 계산기 · 라포르테 공도",
   "short_name": "DSR 계산기",
-  "description": "소득·부채·조건을 넣으면 주택담보대출 한도와 DSR을 즉시 계산합니다.",
+  "description": "오늘 금리판에서 금리를 고르면 DSR 한도까지 바로 계산합니다. 라포르테 공도 상담용.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./index.html",

@@ -1,5 +1,5 @@
 /* DSR 계산기 서비스워커 — 오프라인 캐시 */
-var CACHE = 'dsr-v1';
+var CACHE = 'dsr-v2';
 var ASSETS = [
   './',
   './index.html',
